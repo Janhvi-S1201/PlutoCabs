@@ -1,0 +1,1 @@
+This file tests whether I can push in repo as collaborator or not.
