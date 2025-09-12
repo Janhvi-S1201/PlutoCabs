@@ -20,6 +20,10 @@ body {
 .bold {
     font-weight: bold;
 }
+.paragraph{
+    /* text-align: justify; */
+}
+
 
 /* Header */
 header {
@@ -40,6 +44,7 @@ header {
     font-size: 24px;
     text-decoration: none;
     color: white;
+    cursor: pointer;
 }
 
 .hamburger {
@@ -136,11 +141,11 @@ header {
         color: black;
     }
 }
+/* Header Ends */
 
 
 
-
-
+/* Footer */
 footer {
     font-family: 'Inter', sans-serif;
     background-color: #1f2937;
@@ -226,6 +231,7 @@ footer {
     text-align: center;
     font-size: 0.875rem;
 }
+/* Footer Ends */
 
 
 
@@ -254,8 +260,7 @@ footer {
 
 
 
-
-/* Hero Section */
+/* Hero Section Starts */
 
 .hero-sec {
     display: flex;
@@ -294,13 +299,14 @@ footer {
 .hero-right img {
     border-radius: 12px;
 }
-
+/* Hero Section Ends */
 
 
 
 
 
 /* How It Works Section */
+
 .how-it-works-sec {
     display: flex;
     max-width: 50vw;
@@ -409,3 +415,5 @@ footer {
         font-size: 35px;
     }
 }
+
+/* How It Works Section Ends */
