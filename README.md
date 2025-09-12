@@ -1,6 +1,6 @@
 # PlutoCabs – Ride Sharing / Cab Booking System
 
-PlutoCabs is a web-based **ride-sharing and cab booking platform** built as a college project.  
+PlutoCabs is a web-based **ride-sharing and cab booking platform**.  
 It allows users (riders) to book cabs, while drivers can accept ride requests and manage their trips.  
 The system provides seamless ride booking, driver allocation, fare estimation, and payment integration.
 
