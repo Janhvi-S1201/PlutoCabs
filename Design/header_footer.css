@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    /* background-color: #1a1c2b; */
+    background-color: rgba(66, 133, 110, 0.2);
+    color: black;
+}
+.line{
+    border: 1px solid white;
+}
+.bold{
+    font-weight: bold;
+}
+
+/* Header */
+header {
+    height: 60px;
+    background-color: aquamarine;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+    position: relative;
+    z-index: 1000;
+}
+
+.page-head {
+    font-weight: 600;
+    font-size: 24px;
+    text-decoration: none;
+    color: black;
+}
+
+.hamburger {
+    display: none;
+}
+
+.nav-bar ul {
+    display: flex;
+}
+
+.nav-bar ul li {
+    list-style: none;
+}
+
+.nav-bar ul li a {
+    display: block;
+    color: black;
+    font-size: 16px;
+    padding: 8px 20px;
+    border-radius: 50px;
+    transition: 0.2s;
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+.nav-bar ul li a:hover {
+    color: white;
+    background: rgb(66, 133, 110);
+}
+
+.nav-bar ul li a.active {
+    color: white;
+    background: rgb(66, 133, 110);
+}
+
+@media only screen and (max-width: 1320px) {
+    header {
+        padding: 0 50px;
+    }
+}
+
+@media only screen and (max-width: 1100px) {
+    header {
+        padding: 0 30px;
+    }
+}
+
+@media only screen and (max-width: 932px) {
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    .hamburger .line {
+        width: 30px;
+        height: 3px;
+        background: black;
+        margin: 6px 0;
+    }
+
+    .nav-bar {
+        height: 0;
+        position: fixed;
+        top: 80px;
+        left: 0;
+        right: 0;
+        width: 100vw;
+        background: white;
+        transition: height 0.2s ease;
+        overflow: hidden;
+        z-index: 999;
+    }
+
+    .nav-bar.active {
+        height: calc(100vh - 80px);
+    }
+
+    .nav-bar ul {
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
+        padding-top: 20px;
+        text-align: center;
+        transition: opacity 0.5s ease;
+        opacity: 0;
+    }
+
+    .nav-bar.active ul {
+        opacity: 1;
+    }
+
+    .nav-bar ul li a {
+        margin-bottom: 12px;
+        color: black;
+    }
+}
+
+
+
+
+
+/* Footer */
+footer {
+    background: white;
+    color: black;
+    max-width: 100vw;
+    margin: auto;
+    padding: 34px;
+}
+
+footer .ques {
+    padding: 34px 0px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: black;
+    gap: 20px;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer a {
+    font-size: 14px;
+    color: black;
+}
+
+@media (max-width: 900px) {
+    .footer {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-item {
+        align-items: center;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Hero Section */
+
+.hero-sec
+{
+    display: flex;
+    /* border: 2px solid red; */
+    max-width: 50vw;
+    margin: auto;   
+    color: black;
+    height: 40vh;
+    margin-top: 25px;
+}
+
+.hero-left{
+    width: 45%;
+    margin: 20px 0 0 0;
+    /* border: 1px solid black; */
+}
+.hero-head
+{
+    font-size: 45px;
+    font-weight: 600;
+    color: rgb(66, 133, 110);
+}
+.hero-description
+{
+    font-size: 18px;
+    padding: 2px;
+    margin-top: 20px;
+}
+
+.hero-right
+{
+    margin-top: 22px;
+    margin-left: 5px; 
+}
+.hero-right img{
+    border-radius: 12px;
+}
