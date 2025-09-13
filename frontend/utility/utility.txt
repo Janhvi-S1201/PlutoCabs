@@ -1,6 +1,10 @@
 **This file is for the design theme and colors for the frontend of the website**.
 
 
+all these things are in the dafault_head_foot.css
+
+If new colors or fonts need to be added, please directly add them in the dafault_head_foot.css file and add comments for what purpose they have been added or better yet just use another :root{} to add them and define their use.
+
 /* Color Variables */
 :root {
   --body-bg: rgba(66, 133, 110, 0.1);
