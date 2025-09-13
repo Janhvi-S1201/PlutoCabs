@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --section-head-color: #4e77af;
+    --section-desc-color: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    /* background-color: #1a1c2b; */
+    /* background-color: rgba(66, 133, 110, 0.1); */
+    color: black;
+}
+
+.line {
+    border: 1px solid white;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Hero Section Starts */
+
+.hero-sec {
+    display: flex;
+    max-width: 50vw;
+    margin: auto;
+    color: black;
+    height: 40vh;
+    margin-top: 25px;
+}
+
+.hero-left {
+    width: 45%;
+    margin: 20px 0 0 0;
+}
+
+.hero-head {
+    font-size: 45px;
+    font-weight: 600;
+    color: var(--section-head-color);
+}
+
+.hero-description {
+    font-size: 18px;
+    padding: 2px;
+    margin-top: 20px;
+}
+
+.hero-right {
+    margin-top: 22px;
+    margin-left: 5px;
+}
+
+.hero-right img {
+    border-radius: 12px;
+}
+
+/* Hero Section Ends */
+
+
+
+
+
+/* How It Works Section */
+
+.how-it-works-sec {
+    display: flex;
+    max-width: 50vw;
+    margin: auto;
+    color: black;
+    padding: 50px 0;
+    align-items: center;
+}
+
+.how-it-works-left {
+    width: 50%;
+    margin: 20px 0;
+}
+
+.how-it-works-right {
+    width: 50%;
+    padding: 0 10px;
+}
+
+.how-it-works-head {
+    font-size: 45px;
+    font-weight: 600;
+    color: var(--section-head-color);
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.step-icon {
+    width: 50px;
+    height: 50px;
+    background-color: var(--section-head-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.step-text {
+    margin-left: 20px;
+}
+
+.step-text h4 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: var(--section-head-color);
+}
+
+.step-text p {
+    font-size: 16px;
+}
+
+@media only screen and (max-width: 932px) {
+
+    .hero-sec,
+    .how-it-works-sec {
+        max-width: 90vw;
+        flex-direction: column;
+        padding: 20px 0;
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    .hero-left,
+    .how-it-works-left {
+        width: 100%;
+        margin: 0;
+    }
+
+    .hero-right img {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .how-it-works-right {
+        width: 100%;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    .step {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .step-text {
+        margin: 10px 0 0 0;
+    }
+
+    .hero-head,
+    .how-it-works-head {
+        font-size: 35px;
+    }
+}
+
+/* How It Works Section Ends */

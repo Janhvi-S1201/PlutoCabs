@@ -1,0 +1,260 @@
+/* This file maintains the design theme across all pages and avoids duplication of code. */
+
+/* Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+/* Color Variables */
+:root {
+    --body-bg: rgba(66, 133, 110, 0.1);
+    --header-footer-bg: #1f2937;
+    --navbar-bg: #374861;
+
+    --footer-heading-color: ;
+    --footer-default-color: #d1d5db;
+    --footer-link-color: #9ca3af;
+    --footer-border: #374151;
+
+
+    --section-head-color: #4e77af;
+    --section-desc-color: black;
+}
+
+/* Fonts */
+:root {
+    --header-font: 'Poppins', sans-serif;
+    --footer-font: 'Inter', sans-serif;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: var(--header-font);
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--body-bg);
+    color: black;
+}
+
+.line {
+    border: 1px solid white;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+
+/* Header */
+header {
+    height: 60px;
+    background-color: var(--header-footer-bg);
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+    position: relative;
+    z-index: 1000;
+}
+
+.page-head {
+    font-weight: 600;
+    font-size: 24px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+.hamburger {
+    display: none;
+}
+
+.nav-bar ul {
+    display: flex;
+}
+
+.nav-bar ul li {
+    list-style: none;
+}
+
+.nav-bar ul li a {
+    display: block;
+    color: white;
+    font-size: 16px;
+    padding: 8px 20px;
+    border-radius: 50px;
+    transition: 0.2s;
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+.nav-bar ul li a:hover {
+    color: white;
+    background: var(--navbar-bg);
+}
+
+.nav-bar ul li a.active {
+    color: white;
+    background: var(--navbar-bg);
+}
+
+@media only screen and (max-width: 1320px) {
+    header {
+        padding: 0 50px;
+    }
+}
+
+@media only screen and (max-width: 1100px) {
+    header {
+        padding: 0 30px;
+    }
+}
+
+@media only screen and (max-width: 932px) {
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    .hamburger .line {
+        width: 30px;
+        height: 3px;
+        background: black;
+        margin: 6px 0;
+    }
+
+    .nav-bar {
+        height: 0;
+        position: fixed;
+        top: 80px;
+        left: 0;
+        right: 0;
+        width: 100vw;
+        background: white;
+        transition: height 0.2s ease;
+        overflow: hidden;
+        z-index: 999;
+    }
+
+    .nav-bar.active {
+        height: calc(100vh - 80px);
+    }
+
+    .nav-bar ul {
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
+        padding-top: 20px;
+        text-align: center;
+        transition: opacity 0.5s ease;
+        opacity: 0;
+    }
+
+    .nav-bar.active ul {
+        opacity: 1;
+    }
+
+    .nav-bar ul li a {
+        margin-bottom: 12px;
+        color: black;
+    }
+}
+
+/* Header Ends */
+
+
+
+/* Footer */
+footer {
+    font-family: var(--footer-font);
+    background-color: var(--header-footer-bg);
+    color: var(--footer-default-color);
+    padding: 3rem 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 640px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    .footer-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.footer-section h4 {
+    color: white;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.footer-section p {
+    font-size: 0.875rem;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: var(--footer-link-color);
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color 0.2s ease-in-out;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.social-links svg {
+    color: var(--footer-link-color);
+    transition: color 0.2s ease-in-out;
+}
+
+.social-links a:hover svg {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--footer-border);
+    padding-top: 1.5rem;
+    text-align: center;
+    font-size: 0.875rem;
+}
+
+/* Footer Ends */

@@ -1,15 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
+// This file maintains the design theme across all pages and avoids duplication of code.
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pluto Cabs</title>
-    <link rel="stylesheet" href="header_footer.css">
-</head>
-
-<body>
-    <header>
+// Header
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelector("header").innerHTML = `
         <div class="page-head bold">Pluto</div>
         <div class="hamburger">
             <div class="line"></div>
@@ -26,63 +19,35 @@
                 <li><a href="">About Us</a></li>
             </ul>
         </nav>
-    </header>
+    `;
+});
 
-    <section class="hero-sec">
+// Hamburger for NavBar
+document.addEventListener("DOMContentLoaded", function() 
+{
+    const hamburger = document.querySelector(".hamburger");
+    const navBar = document.querySelector(".nav-bar");
+    const navLinks = document.querySelectorAll(".nav-bar ul li a");
 
-        <div class="hero-left">
+    hamburger.onclick = function() 
+    {
+        navBar.classList.toggle("active");
+    };
+
+    navLinks.forEach(link => 
+        {
+        link.onclick = function() 
+        {
+            navBar.classList.remove("active");
+        };
+    });
+});
 
 
-            <div class="hero-head">Ride with Us. Lorem ipsum dolor sit amet.</div>
 
-            <div class="hero-description paragraph">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate laborum
-                iusto reprehenderit, aut omnis eveniet asperiores et eius dolore laudantium doloribus veritatis
-                obcaecati quia illo fuga soluta optio sequi eligendi saepe placeat, ullam quidem maxime earum adipisci.
-                Accusantium saepe ipsa in, eaque ab praesentium culpa, illum fugiat pariatur rem vitae.</div>
-        </div>
-
-        <div class="hero-right">
-            <img src="temp_home_img.jpeg" alt="">
-        </div>
-
-    </section>
-
-
-    <section class="how-it-works-sec">
-        <div class="how-it-works-left">
-            <div class="how-it-works-head">How it Works.</div>
-            <div class="hero-description paragraph">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum, debitis.
-                Lorem ipsum dolor sit amet consectetur. Lorem, ipsum dolor sit amet consectetur adipisicing.</div>
-        </div>
-        <div class="how-it-works-right">
-            <div class="step">
-                <div class="step-icon">1</div>
-                <div class="step-text">
-                    <h4>Book your ride</h4>
-                    <p class="paragraph">Enter your pickup and drop-off locations, choose your car type, and confirm your booking with a
-                        single tap.</p>
-                </div>
-            </div>
-            <div class="step">
-                <div class="step-icon">2</div>
-                <div class="step-text">
-                    <h4>Get a matched driver</h4>
-                    <p class="paragraph">Our system instantly finds the nearest available driver, so you don't have to wait. You can track
-                        their arrival in real-time.</p>
-                </div>
-            </div>
-            <div class="step">
-                <div class="step-icon">3</div>
-                <div class="step-text">
-                    <h4>Enjoy your trip</h4>
-                    <p class="paragraph">Sit back and relax while our professional driver takes you to your destination safely and
-                        efficiently. Pay easily at the end of your trip.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
+// Footer
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelector("footer").innerHTML = `
         <div class="footer-container">
             <div class="footer-grid">
                 <!-- About & Contact Section -->
@@ -146,14 +111,5 @@
                 <p>&copy; 2025 Pluto. All rights reserved.</p>
             </div>
         </div>
-    </footer>
-
-
-
-
-
-
-    <script src="header.js"></script>
-</body>
-
-</html>
+    `;
+});

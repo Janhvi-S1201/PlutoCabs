@@ -1,0 +1,46 @@
+**This file is for the design theme and colors for the frontend of the website**.
+
+
+/* Color Variables */
+:root {
+  --body-bg: rgba(66, 133, 110, 0.1);
+  --header-footer-bg: #1f2937;
+  --navbar-bg: #374861;
+
+  --footer-heading-color: ;
+  --footer-default-color: #d1d5db;
+  --footer-link-color: #9ca3af;
+  --footer-border: #374151;
+
+
+  --section-head-color: #4e77af;
+  --section-desc-color: #000000; /* Section Description Color */
+}
+
+/* Fonts */
+:root {
+  --header-font: 'Poppins', sans-serif;
+  --footer-font: 'Inter', sans-serif;
+}
+
+
+
+
+
+
+Colors: 
+
+Body's bg: background-color: rgba(66, 133, 110, 0.1);
+Header & Footer BG: background-color: #1f2937;
+NavBar bg: background: #374861;
+Footer links color: color: #9ca3af;
+Section-Head text-color: color: #4e77af;
+Section-Description text-color: black;
+
+Fonts:
+
+Header: Poppins
+Footer: Inter
+
+Rest of the Sections: Depending on the section and dev
+
